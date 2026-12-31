@@ -1,0 +1,16 @@
+Package: com.tong.fontswap
+Version: 2.0.93
+Architecture: iphoneos-arm64
+Maintainer: Tong
+Installed-Size: 556
+Depends: mobilesubstrate
+Filename: debs/com.tong.fontswap_2.0.93_iphoneos-arm64.deb
+Size: 172562
+MD5sum: ab14a8bab070e1ac338b365b60de0280
+SHA1: f0e3e87a94092a92e3e722ca2bf093a0719f945a
+SHA256: 108c7d89fa251bb891b64c92368e5b09e215ee0468f8d124a87158f6df3084c6
+Section: Tweaks
+Description: 导入任意字体包 zip，一键自动替换挂载目录字体，免 Filza 手动复制。支持备份与恢复原字体。
+Author: Tong
+Name: Font一键替换
+
